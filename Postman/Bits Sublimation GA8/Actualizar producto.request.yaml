@@ -1,0 +1,24 @@
+$kind: http-request
+description: ""
+url: http://localhost:8081/api/productos/6
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"nombre\": \"Buzo personalizado\",\r
+
+    \  \"descripcion\": \"Buzo estampado Bits Sublimation\",\r
+
+    \  \"categoria\": \"Buzos\",\r
+
+    \  \"color\": \"Negro\",\r
+
+    \  \"talla\": \"M\",\r
+
+    \  \"precio\": 90000,\r
+
+    \  \"stock\": 20\r
+
+    }"
+order: 2000
